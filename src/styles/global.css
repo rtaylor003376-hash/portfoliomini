@@ -1,0 +1,65 @@
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+:root {
+  --bg: #f5f5f5;
+  --surface: #ffffff;
+  --border: #cccccc;
+  --muted: #999999;
+  --text: #222222;
+  --text-dim: #555555;
+  --accent: #3366cc;
+  --accent-dk: #254e9e;
+
+  --font-display: Arial, Helvetica, sans-serif;
+  --font-mono: "Courier New", monospace;
+
+  --nav-h: 56px;
+  --max-w: 960px;
+  --gutter: 1.5rem;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: Arial, Helvetica, sans-serif;
+  font-size: 16px;
+  line-height: 1.6;
+  min-height: 100vh;
+}
+
+a {
+  color: var(--accent);
+  text-decoration: underline;
+}
+img {
+  max-width: 100%;
+  display: block;
+}
+
+.container {
+  max-width: var(--max-w);
+  margin: 0 auto;
+  padding: 0 var(--gutter);
+}
+
+.tag {
+  display: inline-block;
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  padding: 2px 8px;
+  border: 1px solid var(--border);
+  background: #eeeeee;
+  color: var(--text-dim);
+}
+
+.tag.accent {
+  border-color: var(--accent);
+  color: var(--accent);
+  background: #eef1fa;
+}
